@@ -12,7 +12,7 @@ ROS 2 Humble 기반의 **LIMO PRO 자율주행 차량**, **OpenMANIPULATOR-X 로
 
 아래 이미지를 클릭하면 전체 통합 데모 영상을 확인할 수 있습니다.
 
-<a href="https://youtu.be/PJqr7B7FQMQ">
+<a href="https://youtu.be/nxqy23o_2zg">
   <img src="https://img.youtube.com/vi/PJqr7B7FQMQ/hqdefault.jpg" width="900" alt="LIMO Mine Detection and OpenManipulator Collection Demo">
 </a>
 
