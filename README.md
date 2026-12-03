@@ -2,6 +2,8 @@
   <img src="https://img.youtube.com/vi/nxqy23o_2zg/maxresdefault.jpg" width="900" alt="LIMO Mine Detection and OpenManipulator Collection Demo — 클릭하여 영상 보기">
 </a>
 
+사진을 누르시면 유튜브로 연결됩니다
+
 # LIMO PRO Mine Detection and OpenManipulator Collection System
 
 ROS 2 Humble 기반의 **LIMO PRO 자율주행 차량**, **OpenMANIPULATOR-X 로봇팔**, **RGB-D 카메라**, **Arduino 금속 센서**, **송풍 모터**를 통합한 캡스톤 디자인 프로젝트입니다.
