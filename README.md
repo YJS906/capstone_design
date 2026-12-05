@@ -14,15 +14,13 @@ ROS 2 Humble 기반의 **LIMO PRO 자율주행 차량**, **OpenMANIPULATOR-X 로
 
 ---
 
-## 2026 충북ICT 성과보고회 작품 소개서
+## 2026 충북대학교 전자정보대학 캡스톤디자인 경진대회 우수상
 
-**1페이지**
+<img src="docs/images/cbnu-capstone-2026-excellence-award.png" width="900" alt="2026 충북대학교 전자정보대학 캡스톤디자인 경진대회 우수상 상장" />
 
-<img src="docs/images/chungbuk-ict-2026-page-1.png" width="900" alt="2026 충북ICT 성과보고회 작품 소개서 1페이지" />
+## 캡스톤디자인 작품 포스터
 
-**2페이지**
-
-<img src="docs/images/chungbuk-ict-2026-page-2.png" width="900" alt="2026 충북ICT 성과보고회 작품 소개서 2페이지" />
+<img src="docs/images/capstone-design-poster.png" width="900" alt="지뢰 제거 로봇 캡스톤디자인 작품 포스터 — 양세현, 여진승, 이재풍" />
 
 ---
 
